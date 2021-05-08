@@ -1,6 +1,6 @@
 Welcome to the SpringBootAzureKeyValut wiki!
 
-AzurekeyValut used for one of the secured Authentication mechanism for your Application. The Secrets are stored as keyVault and we can restrict to disable or modify username, password based privilege's. As we have different options using AWS,HashiCorp,CryptographyUtils. 
+AzurekeyValut used for one of the secured Authentication mechanism for your Application. The Secrets are stored as keyVault and we can restrict to modify username, password based on privilege's. As we have different options using AWS,HashiCorp,CryptographyUtils. 
 User should have account (http://portal.azure.com) for access azure storage details like storage accountname,client Id,tenant id,client key etc..
 
 Navigation to keyVault : Login into Azure portal --> Search Microsoft Azure type Key Valut --> Choose Key Vault name --> click on Secrets.
